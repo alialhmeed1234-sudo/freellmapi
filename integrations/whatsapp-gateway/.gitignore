@@ -1,0 +1,7 @@
+# Local secrets and Python artefacts for the WhatsApp gateway
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.venv/
